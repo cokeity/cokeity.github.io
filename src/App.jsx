@@ -7,36 +7,126 @@ import {
   Link,
 } from 'react-router-dom'
 
+const experiences = [
+  {
+    category: 'ENGINEERING · APPLE · 2023 – PRESENT',
+    title: 'Software Engineer, FPGA Prototyping & Emulation Team',
+    description:
+      'Serving as lead frontend engineer on an internal hardware-lab platform, building full-stack features across a React frontend and Django microservices that provide web-based and CLI interfaces for managing prototyping resources—supporting ~80 administrators and thousands of FPGA and emulation users.',
+    tags: ['React', 'Django', 'Python', 'JavaScript', 'REST APIs'],
+  },
+  {
+    category: 'ENGINEERING · APPLE · 2020 – 2023',
+    title: 'Platform Engineer, FPGA Prototyping & Emulation Team',
+    description:
+      'Developed SystemVerilog and C++ bus monitors and transactors used by multiple SoC verification teams to analyze interface activity and debug designs on emulators, and profiled runtime performance and resource consumption to guide compilation tradeoffs and annual budget planning.',
+    tags: ['SystemVerilog', 'C++', 'Python', 'Tcl', 'Emulation'],
+  },
+  {
+    category: 'ENGINEERING · APPLE · 2019',
+    title: 'Platform Engineering Intern, FPGA Prototyping & Emulation Team',
+    description:
+      'Designed and implemented an automation flow to validate time-domain multiplexing between FPGAs against real design hardware and specifications during initial system bring-up, and developed Python scripts to generate SystemVerilog, design files, and automation files for FPGA prototyping and bitstream generation.',
+    tags: ['Python', 'SystemVerilog', 'FPGA', 'Automation'],
+  },
+  {
+    category: 'ENGINEERING · META · 2018',
+    title: 'Software Engineering Intern, Evergreen Team',
+    description:
+      'Prototyped an optimization program for placing server racks in data centers to maximize resource utilization while balancing power, cooling, and network bandwidth constraints, and used SQL and Python to build and maintain data center resource management tooling.',
+    tags: ['Python', 'SQL', 'Optimization', 'Infrastructure'],
+  },
+  {
+    category: 'ENGINEERING · META · 2017',
+    title: 'Facebook University Intern, iOS',
+    description:
+      'Collaborated in a three-person team to build a multilingual news application for iOS and explored experimental computer vision functionality to generate facts and facilitate news sharing.',
+    tags: ['Swift', 'iOS', 'Computer Vision'],
+    link: {
+      label: 'See Program Information',
+      url: 'https://www.metacareers.com/blog/facebook-university-interns-give-us-a-behind-the-scenes-look-at-their-work/',
+    },
+    note: 'Note: Meta confirmed in April 2025 that the program accepted its final class and is no longer open to new applicants.',
+  },
+]
+
 const projects = [
   {
-    number: '01',
-    category: 'ENGINEERING · APPLE',
-    title: 'Building the systems behind the interface',
+    category: 'CAPSTONE · CMU ECE · JAN – MAY 2020',
+    title: 'Resisthor',
     description:
-      'Software engineering work across tools and infrastructure. A place to explain the problem, the technical contribution, and what the experience revealed about the people using these systems.',
-    tags: ['Software systems', 'Infrastructure', 'Engineering'],
-    type: 'engineering',
-    note: 'Replace this draft with a specific project, your role, and concrete outcomes you can publicly discuss.',
+      'Developed an automated system to identify, retrieve, and sort reusable resistors from breadboards to address component waste in university circuit laboratories. Designed and simulated a Z-axis rack-and-pinion mechanism and rotating robotic gripper; evaluated six stepper motors for movement, positioning accuracy, and timing to inform mechanical design.',
+    tags: ['Robotics', 'Mechanical Design', 'Stepper Motors', 'ECE Capstone'],
+    link: {
+      label: 'Watch Demo Video',
+      url: 'https://course.ece.cmu.edu/~ece500/projects/s20-teamb7/2020/05/04/demo-video/',
+    },
   },
   {
-    number: '02',
-    category: 'HCI · CARNEGIE MELLON',
-    title: 'Language, learning, and adaptive agents',
+    category: 'RESEARCH · CMU HCI · 2017 – 2018',
+    title: 'Alex',
     description:
-      'A semester of exposure to human-computer interaction research through the Alex Project, exploring how an agent’s language can shape a child’s learning experience.',
-    tags: ['HCI', 'Language', 'Learning'],
-    type: 'research',
-    note: 'Clarify your exact contribution, methods, and what you personally observed. Do not imply authorship or results beyond your role.',
+      'Intern at Carnegie Mellon University’s Human-Computer Interaction Institute contributing to the Alex Project, which investigated how cultural and linguistic congruence in virtual peer interactions affects student learning outcomes. Led two other students in developing a Python application to record participants’ pre- and post-interaction responses for research data collection.',
+    tags: ['HCI', 'Python', 'Language & Learning', 'Research'],
+    link: {
+      label: 'Learn More',
+      url: 'https://www.justinecassell.com/articulab/projects/alex/',
+    },
   },
   {
-    number: '03',
-    category: 'INDEPENDENT · IN PROGRESS',
-    title: 'Questions about agency in algorithmic environments',
+    category: 'RESEARCH · NATIONAL YANG MING UNIVERSITY · 2014 – 2016',
+    title: 'Sleep, Internet use, and depressive symptoms among college students',
     description:
-      'An evolving collection of observations and small explorations about how computational systems shape attention, choice, identity, and everyday behavior.',
-    tags: ['Social algorithms', 'Human agency', 'Exploration'],
-    type: 'exploration',
-    note: 'Add a real artifact here when you have one: an essay, prototype, interview study, visualization, or annotated reading.',
+      'Independent researcher investigating the association between depressive symptoms and the ratio of time spent sleeping and using the Internet among college students using multivariate regression in STATA. Received a Student Award Honorable Mention at the 143rd APHA School Health and Services.',
+    tags: ['STATA', 'Multivariate Regression', 'Public Health'],
+    note: 'Note: Per the American Public Health Association’s Past Meetings page, only programs and abstracts from 2020 onward are available online.',
+  },
+  {
+    category: 'EXPLORATION · TARTANHACKS · 2017',
+    title: 'XYZ',
+    description:
+      'Developed an Android application using Unity and the Vuforia API for an augmented-reality drawing experience, connecting a physical stylus and triangulating its position to render drawings in an augmented 3D environment. Awarded Most Likely to Make Tangible & Lasting Change at TartanHacks.',
+    tags: ['Unity', 'Vuforia', 'Android', 'Augmented Reality'],
+    link: {
+      label: 'View on Devpost',
+      url: 'https://devpost.com/software/xyz-ar',
+    },
+  },
+  {
+    category: 'EXPLORATION · HACKCMU · 2016',
+    title: 'SpotLight',
+    description:
+      'Built a motion-sensing directional light with Android Studio, Arduino, and infrared motion sensors so users can move around without turning on bright room lights, writing the Java code connecting the Android app to the Arduino device over Bluetooth. Received the User Impact Award Presented by Google at HackCMU.',
+    tags: ['Android', 'Java', 'Arduino', 'Bluetooth'],
+    link: {
+      label: 'View on Devpost',
+      url: 'https://devpost.com/software/spotlight-mlc9xv',
+    },
+  },
+  {
+    category: 'EXPLORATION · HACK112 · 2016',
+    title: 'Random Tkinter',
+    description:
+      'A fun project with a friend to come up with as many different short interactive modes as possible. Built with Python and Tkinter for Carnegie Mellon’s 15-112 Intro to CS hackathon (Hack112), the series of interactive screens ranged from simple flashing images to minigames. A fun time!',
+    tags: ['Python', 'Tkinter'],
+    link: {
+      label: 'View on Devpost',
+      url: 'https://devpost.com/software/random-tkinter',
+    },
+  },
+]
+
+const personalProjects = [
+  {
+    category: 'CERAMICS · 2025',
+    title: 'Random Tkinter',
+    description:
+      'A fun project with a friend to come up with as many different short interactive modes as possible. Built with Python and Tkinter for Carnegie Mellon’s 15-112 Intro to CS hackathon (Hack112), the series of interactive screens ranged from simple flashing images to minigames. A fun time!',
+    tags: ['Art'],
+    link: {
+      label: 'View on Devpost',
+      url: 'https://devpost.com/software/random-tkinter',
+    },
   },
 ]
 
@@ -45,6 +135,8 @@ function Header() {
     { label: 'Home', to: '/' },
     { label: 'About', to: '/about' },
     { label: 'Projects', to: '/projects' },
+    { label: 'Experience', to: '/experience' },
+    { label: 'Personal Projects', to: '/personal-projects' },
     { label: 'CV & Contact', to: '/cv' },
   ]
 
@@ -81,28 +173,11 @@ function Header() {
   )
 }
 
-function PageHeading({ eyebrow, title, description }) {
-  return (
-    <div className="page-heading">
-      <div className="eyebrow">{eyebrow}</div>
-      <h1>{title}</h1>
-      {description && <p>{description}</p>}
-    </div>
-  )
-}
-
 function Home() {
   return (
     <main className="page-container home-page">
-      <div className="home-status">
-        <span className="status-dot" />
-        ENGINEER / INDEPENDENTLY EXPLORING HCI AND SOCIAL COMPUTING
-      </div>
-
       <section className="home-intro">
-        <h1>
-          Technology shapes how we understand the world.
-        </h1>
+        <h1>Systems, people, and society.</h1>
 
         <p className="home-description">
           I'm Claire, a software engineer interested in the relationship
@@ -112,40 +187,16 @@ function Home() {
         </p>
 
         <div className="home-actions">
-          <Link className="primary-button" to="/about">
-            More about me <span>→</span>
+          <Link className="primary-button" to="/projects">
+            Explore my work <span>→</span>
           </Link>
-          <Link className="secondary-link" to="/projects">
-            Explore my work →
+          <Link className="secondary-link" to="/experience">
+            See my experiences →
+          </Link>
+          <Link className="secondary-link" to="/personal-projects">
+            More about me →
           </Link>
         </div>
-      </section>
-
-      <section className="home-lower">
-        <div className="home-block">
-          <div className="eyebrow">BACKGROUND</div>
-          <p>Computer engineering, software engineering, and an introduction to HCI research.</p>
-        </div>
-
-        <div className="home-block">
-          <div className="eyebrow">CURRENT INTERESTS</div>
-          <p>Social algorithms, human agency, interaction design, and technology's effects on society.</p>
-        </div>
-
-        <div className="home-block">
-          <div className="eyebrow">ON THIS SITE</div>
-          <p>Selected projects, research interests, working questions, and professional background.</p>
-        </div>
-      </section>
-
-      <section className="home-feature">
-        <div>
-          <div className="eyebrow">SELECTED WORK</div>
-          <h2>From engineering systems to studying their effects.</h2>
-        </div>
-        <Link to="/projects" className="text-link">
-          View projects →
-        </Link>
       </section>
     </main>
   )
@@ -154,12 +205,6 @@ function Home() {
 function About() {
   return (
     <main className="page-container">
-      <PageHeading
-        eyebrow="01 / ABOUT"
-        title="About me"
-        description="My background, interests, and the questions guiding my next steps."
-      />
-
       <div className="about-layout">
         <aside className="about-sidebar">
           <div className="profile-placeholder">
@@ -167,8 +212,9 @@ function About() {
           </div>
           <div className="sidebar-detail">
             <span className="eyebrow">BACKGROUND</span>
-            <p>Computer engineering</p>
-            <p>Software engineering</p>
+            <p>M.S. & B.S. ECE, Carnegie Mellon</p>
+            <p>Minor in HCI</p>
+            <p>Software Engineer, Apple</p>
           </div>
           <div className="sidebar-detail">
             <span className="eyebrow">INTERESTS</span>
@@ -182,25 +228,33 @@ function About() {
           <h2>Engineering gave me a way to build technology. Research made me curious about what technology builds in us.</h2>
 
           <p>
-            I studied electrical and computer engineering and went on to work
-            as a software engineer. My professional experience has given me
-            a technical perspective on the systems and infrastructure that
-            make digital products possible.
+            I completed my B.S. and M.S. in Electrical and Computer Engineering
+            with a minor in Human-Computer Interaction through Carnegie Mellon
+            University’s Integrated Bachelor’s/Master’s program, and went on to
+            work on Apple’s FPGA Prototyping & Emulation team. Starting as a
+            Platform Engineer building SystemVerilog and C++ bus monitors and
+            profiling emulation performance, I now serve as a Software Engineer
+            and lead frontend engineer building full-stack React and Django
+            tools used by administrators and thousands of hardware engineers.
           </p>
 
           <p>
-            Alongside engineering, I became interested in the relationship
-            between technology and human behavior. During my time at Carnegie
-            Mellon, I had an introduction to human-computer interaction
-            research through the Alex Project.
+            Alongside engineering—including earlier internships on data center
+            optimization and iOS at Meta and teaching Electronic Devices and
+            Analog Circuits at CMU—I became interested in the relationship
+            between technology and human behavior. At CMU’s Human-Computer
+            Interaction Institute, I contributed to the Alex Project, studying
+            how cultural and linguistic congruence in virtual peer interactions
+            affects student learning outcomes, after earlier independent
+            research at National Yang Ming University examining time-use
+            patterns and depressive symptoms among college students.
           </p>
 
           <p>
-            That experience helped me think about how an interactive agent's
-            language and behavior can influence a learning experience.
-            It also raised broader questions for me about the assumptions
-            embedded in computational systems and the people those systems
-            are designed to serve.
+            Those experiences helped me think about how an interactive agent’s
+            language and behavior can shape a learning experience, as well as
+            the broader assumptions embedded in computational systems and the
+            people those systems are designed to serve.
           </p>
 
           <h3>What I'm interested in studying</h3>
@@ -230,70 +284,62 @@ function About() {
   )
 }
 
+function WorkSection({ items }) {
+  return (
+    <div className="project-list">
+      {items.map((item) => (
+        <article className="project-card" key={item.title}>
+          <div className="project-topline">
+            <span>{item.category}</span>
+          </div>
+
+          <h2>{item.title}</h2>
+          <p className="project-description">{item.description}</p>
+
+          <div className="tags">
+            {item.tags.map((tag) => (
+              <span key={tag}>{tag}</span>
+            ))}
+          </div>
+
+          {item.link && (
+            <a
+              className="text-link project-link"
+              href={item.link.url}
+              target="_blank"
+              rel="noreferrer"
+            >
+              {item.link.label} ↗
+            </a>
+          )}
+
+          {item.note && <p className="project-note">{item.note}</p>}
+        </article>
+      ))}
+    </div>
+  )
+}
+
 function Projects() {
-  const [filter, setFilter] = useState('all')
-
-  const visibleProjects =
-    filter === 'all'
-      ? projects
-      : projects.filter((project) => project.type === filter)
-
-  const filters = [
-    ['all', 'All'],
-    ['engineering', 'Engineering'],
-    ['research', 'Research'],
-    ['exploration', 'Explorations'],
-  ]
-
   return (
     <main className="page-container">
-      <PageHeading
-        eyebrow="02 / PROJECTS"
-        title="Selected work"
-        description="Experiences and explorations that inform the questions I'm asking now."
-      />
+      <WorkSection items={projects} />
+    </main>
+  )
+}
 
-      <div className="filters">
-        {filters.map(([value, label]) => (
-          <button
-            key={value}
-            className={filter === value ? 'filter active' : 'filter'}
-            onClick={() => setFilter(value)}
-          >
-            {label}
-          </button>
-        ))}
-      </div>
+function Experience() {
+  return (
+    <main className="page-container">
+      <WorkSection items={experiences} />
+    </main>
+  )
+}
 
-      <div className="project-list">
-        {visibleProjects.map((project) => (
-          <article className="project-card" key={project.number}>
-            <div className="project-topline">
-              <span>PROJECT {project.number}</span>
-              <span>{project.category}</span>
-            </div>
-
-            <h2>{project.title}</h2>
-            <p className="project-description">{project.description}</p>
-
-            <div className="tags">
-              {project.tags.map((tag) => (
-                <span key={tag}>{tag}</span>
-              ))}
-            </div>
-
-            <details className="editing-note">
-              <summary>Portfolio drafting note</summary>
-              <p>{project.note}</p>
-            </details>
-          </article>
-        ))}
-      </div>
-
-      <p className="disclaimer">
-        Project descriptions are starter copy. Revise them to accurately
-        reflect your individual role and contributions.
-      </p>
+function PersonalProjects() {
+  return (
+    <main className="page-container">
+          <WorkSection items={personalProjects} />
     </main>
   )
 }
@@ -301,12 +347,6 @@ function Projects() {
 function CV() {
   return (
     <main className="page-container">
-      <PageHeading
-        eyebrow="04 / CV & CONTACT"
-        title="Background and contact"
-        description="Professional experience, education, and ways to get in touch."
-      />
-
       <section className="cv-section">
         <div className="cv-section-heading">
           <h2>Curriculum vitae</h2>
@@ -319,18 +359,14 @@ function CV() {
           My CV includes my education, professional experience, technical
           background, and research experience.
         </p>
-
-        <p className="cv-note">
-          Add your current CV as <code>public/cv.pdf</code> in your project.
-        </p>
       </section>
 
       <section className="cv-section">
         <h2>Elsewhere</h2>
         <div className="contact-list">
-          <a href="mailto:YOUR_EMAIL@example.com">
+          <a href="mailto:cyclaire25@gmail.com">
             <span>Email</span>
-            <span>YOUR_EMAIL@example.com ↗</span>
+            <span>cyclaire25@gmail.com ↗</span>
           </a>
           <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
             <span>LinkedIn</span>
@@ -366,6 +402,8 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/projects" element={<Projects />} />
+          <Route path="/experience" element={<Experience />} />
+          <Route path="/personal-projects" element={<PersonalProjects />} />
           <Route path="/cv" element={<CV />} />
         </Routes>
 
