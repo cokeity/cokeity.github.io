@@ -242,7 +242,7 @@ function Home() {
   return (
     <main className="page-container home-page">
       <section className="home-intro">
-        <h2>Welcome to my collection of curiosities!</h2>
+        <h2>Welcome to my corner!</h2>
         <p className="home-description">
           I'm Claire! I'm a creator and avid learner. From software and hardware 
           to ceramics and anything in between, I enjoy exploring unfamiliar ideas, 
