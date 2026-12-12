@@ -48,11 +48,29 @@ const experiences = [
     },
     note: 'Note: Meta confirmed in April 2025 that the program accepted its final class and is no longer open to new applicants.',
   },
+  {
+    category: 'TEACHING · CARNEGIE MELLON UNIVERSITY · 2018–2019',
+    title: 'Teaching Assistant, 18-220 Electronic Devices & Analog Circuits',
+    description:
+      'Supported students in learning electronic and analog circuit concepts by supervising laboratory sessions, holding office hours, and grading assignments and exams. Helped students work through circuit analysis, frequency-domain behavior, filters, operational amplifiers, and transistors.',
+    tags: ['Teaching', 'Analog Circuits', 'Circuit Analysis'],
+  },
+  {
+    category: 'LEADERSHIP · CARNEGIE MELLON UNIVERSITY · 2017-2020',
+    title: 'Production Director, WRCT 88.3FM',
+    description:
+      'Lead production of public affairs programming and train new producers at Carnegie Mellon University\'s student-run, non-commercial radio station, which broadcasts music, public affairs, and student-produced shows.',
+    tags: [],
+    link: {
+      label: 'Get to know WRCT',
+      url: 'https://wrct.org',
+    },
+  },
 ]
 
 const projects = [
   {
-    category: 'CAPSTONE · CMU ECE · JAN – MAY 2020',
+    category: 'ROBOTICS · CMU ECE · JAN – MAY 2020',
     title: 'Resisthor',
     description:
       'Developed an automated system to identify, retrieve, and sort reusable resistors from breadboards to address component waste in university circuit laboratories. Designed and simulated a Z-axis rack-and-pinion mechanism and rotating robotic gripper; evaluated six stepper motors for movement, positioning accuracy, and timing to inform mechanical design.',
@@ -61,6 +79,13 @@ const projects = [
       label: 'Watch Demo Video',
       url: 'https://course.ece.cmu.edu/~ece500/projects/s20-teamb7/2020/05/04/demo-video/',
     },
+  },
+  {
+    category: 'COMPUTER ARCHITECTURE · CMU ECE · JAN – MAY 2019',
+    title: '5 Stage Pipeline Processor',
+    description:
+      'Designed and implemented a processor from the ground up in SystemVerilog through a sequence of increasingly complex assignments, culminating in a modern 5-stage pipelined architecture. Built and integrated processor components across successive stages, developing an understanding of processor datapaths, control logic, and modular hardware design.',
+    tags: ['RISC-V', 'System Verilog', 'Computer Architecture'],
   },
   {
     category: 'RESEARCH · CMU HCI · 2017 – 2018',
@@ -80,6 +105,13 @@ const projects = [
       'Independent researcher investigating the association between depressive symptoms and the ratio of time spent sleeping and using the Internet among college students using multivariate regression in STATA. Received a Student Award Honorable Mention at the 143rd APHA School Health and Services.',
     tags: ['STATA', 'Multivariate Regression', 'Public Health'],
     note: 'Note: Per the American Public Health Association’s Past Meetings page, only programs and abstracts from 2020 onward are available online.',
+  },
+  {
+    category: 'EXPLORATION · 2018',
+    title: 'Bri{css}',
+    description:
+      'Developed a physical-digital learning toolkit designed to introduce children to web development through hands-on, kinesthetic interaction. Using computer vision, the prototype recognized physical building blocks representing HTML elements and translated their spatial arrangements into generated code and a live website in a desktop application. The project explored how tangible interaction could make abstract programming concepts more approachable and encourage experimentation through play.',
+    tags: ['Computer Vision', 'Education'],
   },
   {
     category: 'EXPLORATION · TARTANHACKS · 2017',
@@ -107,7 +139,7 @@ const projects = [
     category: 'EXPLORATION · HACK112 · 2016',
     title: 'Random Tkinter',
     description:
-      'A fun project with a friend to come up with as many different short interactive modes as possible. Built with Python and Tkinter for Carnegie Mellon’s 15-112 Intro to CS hackathon (Hack112), the series of interactive screens ranged from simple flashing images to minigames. A fun time!',
+      'Developed as many different short interactive modes as possible, ranging from simple flashing images to minigames. Built with Python and Tkinter for Carnegie Mellon’s 15-112 Intro to CS hackathon (Hack112). Recieved Most Useless Hack at Hack112 and lots of laughs!',
     tags: ['Python', 'Tkinter'],
     link: {
       label: 'View on Devpost',
@@ -116,18 +148,59 @@ const projects = [
   },
 ]
 
-const personalProjects = [
+const explorations = [
   {
-    category: 'CERAMICS · 2025',
-    title: 'Random Tkinter',
+    category: 'CERAMICS · 2022-2026',
+    title: '',
     description:
-      'A fun project with a friend to come up with as many different short interactive modes as possible. Built with Python and Tkinter for Carnegie Mellon’s 15-112 Intro to CS hackathon (Hack112), the series of interactive screens ranged from simple flashing images to minigames. A fun time!',
-    tags: ['Art'],
+      'What started as a hobby has become a big part of my life. I\'ve learned and experimented with different techniques and firing methods alongside potters in California and Oregon. I was selected as one of eight Emerging Artists for the 2026 Oregon Potters Association Annual Showcase, where I exhibited and sold my work.',
+    image: "/images/opa.jpg",
     link: {
-      label: 'View on Devpost',
-      url: 'https://devpost.com/software/random-tkinter',
+      label: 'Read behind the bowls',
+      url: '/CatBowlStory.pdf',
     },
+    note: 'One project I spent a lot of time on was designing and making food bowls for my three cats. For the OPA Showcase, I created a flyer to share the story behind my cats\' bowls.',
   },
+  {
+    category: 'IMPROV COMEDY · 2025',
+    title: '',
+    description:
+      'Yes... and I am grateful for the opportunity at Kickstand Comedy to join the BIPOC class. I learned the fundamentals of improv, but also a lot about myself and the vulnerability it takes to put yourself out there.',
+  },
+  {
+    category: 'POLE DANCING · 2025',
+    title: '',
+    description:
+      'I knew pole dancing would be challenging my comfort zone, and I signed up anyway. I have two left feet, but it pushed me to build strength and become more confident in my body.',
+  },
+  {
+    category: 'METALSMITHING · 2025',
+    title: '',
+    description:
+      'Tried my hand at metalsmithing! Spent three hours each week cutting, filing, soldering, and polishing copper, brass, and silver. Turns out making jewelry reminded me a lot of circuits lab.',
+  },
+  {
+    category: 'MOTORCYCLE · 2024',
+    title: '',
+    description:
+      'Before leaving beautiful, sunny California for Portland, Oregon, one of my best friends and I decided we wanted to learn how to ride a motorcycle. It was an intense two-day course under the scorching sun, but we did it!',
+    image: "/images/motorcycle.jpg",
+  },
+  {
+    category: 'ART · 2023',
+    title: '',
+    description:
+      'Growing up a STEM kid, I have always wanted to learn how to draw properly. I took a beginner art class and this was my first project in that class.',
+    image: "/images/artClass.jpg",
+  },
+  {
+    category: 'CROCHET · 2021',
+    title: '',
+    description:
+      'In classic pandemic fashion, I attended Youtube University and learned how to crochet.',
+    image: "/images/crochet.jpeg",
+  },
+
 ]
 
 function Header() {
@@ -135,8 +208,8 @@ function Header() {
     { label: 'Home', to: '/' },
     { label: 'About', to: '/about' },
     { label: 'Projects', to: '/projects' },
-    { label: 'Experience', to: '/experience' },
-    { label: 'Personal Projects', to: '/personal-projects' },
+    { label: 'Experiences', to: '/experiences' },
+    { label: 'Explorations', to: '/explorations' },
     { label: 'CV & Contact', to: '/cv' },
   ]
 
@@ -190,11 +263,11 @@ function Home() {
           <Link className="primary-button" to="/projects">
             Explore my work <span>→</span>
           </Link>
-          <Link className="secondary-link" to="/experience">
+          <Link className="secondary-link" to="/experiences">
             See my experiences →
           </Link>
-          <Link className="secondary-link" to="/personal-projects">
-            More about me →
+          <Link className="secondary-link" to="/explorations">
+            Get to know me →
           </Link>
         </div>
       </section>
@@ -215,12 +288,6 @@ function About() {
             <p>M.S. & B.S. ECE, Carnegie Mellon</p>
             <p>Minor in HCI</p>
             <p>Software Engineer, Apple</p>
-          </div>
-          <div className="sidebar-detail">
-            <span className="eyebrow">INTERESTS</span>
-            <p>Human-computer interaction</p>
-            <p>Social computing</p>
-            <p>Algorithmic systems</p>
           </div>
         </aside>
 
@@ -270,14 +337,33 @@ function About() {
             I want to bring together technical understanding and a
             human-centered perspective to study these questions more deeply.
           </p>
+          <div className="cv-section-heading">
+          <a className="primary-button" href="/cv.pdf" target="_blank" rel="noreferrer">
+            View CV <span>↗</span>
+          </a>
+        </div>
+        <br />
+        <section className="cv-section">
+        <div className="contact-list">
+          <a href="mailto:cyclaire25@gmail.com">
+            <span>Email</span>
+            <span>cyclaire25@gmail.com ↗</span>
+          </a>
+          <a href="https://www.instagram.com/clayireceramics/" target="_blank" rel="noreferrer">
+            <span>Ceramics Instagram</span>
+            <span>@clayireceramics</span>
+          </a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+            <span>LinkedIn</span>
+            <span>Professional profile ↗</span>
+          </a>
+          <a href="https://github.com/cokeity" target="_blank" rel="noreferrer">
+            <span>GitHub</span>
+            <span>cokeity ↗</span>
+          </a>
+        </div>
+      </section>
 
-          <div className="interest-list">
-            <span>Social algorithms</span>
-            <span>Human agency</span>
-            <span>Human-computer interaction</span>
-            <span>Language and learning</span>
-            <span>Technology and society</span>
-          </div>
         </article>
       </div>
     </main>
@@ -288,32 +374,45 @@ function WorkSection({ items }) {
   return (
     <div className="project-list">
       {items.map((item) => (
-        <article className="project-card" key={item.title}>
-          <div className="project-topline">
-            <span>{item.category}</span>
+        <article
+          className={`project-card ${item.image ? 'has-image' : ''}`}
+          key={item.title}
+        >
+          <div className="project-content">
+            <div className="project-topline">
+              <span>{item.category}</span>
+            </div>
+
+            <h2>{item.title}</h2>
+            <p className="project-description">{item.description}</p>
+
+            {item.tags?.length > 0 && (
+              <div className="tags">
+                {item.tags.map((tag) => (
+                  <span key={tag}>{tag}</span>
+                ))}
+              </div>
+            )}
+
+            {item.link && (
+              <a
+                className="text-link project-link"
+                href={item.link.url}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {item.link.label} ↗
+              </a>
+            )}
+
+            {item.note && <p className="project-note">{item.note}</p>}
           </div>
 
-          <h2>{item.title}</h2>
-          <p className="project-description">{item.description}</p>
-
-          <div className="tags">
-            {item.tags.map((tag) => (
-              <span key={tag}>{tag}</span>
-            ))}
-          </div>
-
-          {item.link && (
-            <a
-              className="text-link project-link"
-              href={item.link.url}
-              target="_blank"
-              rel="noreferrer"
-            >
-              {item.link.label} ↗
-            </a>
+          {item.image && (
+            <div className="project-image">
+              <img src={item.image} alt={item.imageAlt || item.title} />
+            </div>
           )}
-
-          {item.note && <p className="project-note">{item.note}</p>}
         </article>
       ))}
     </div>
@@ -328,7 +427,7 @@ function Projects() {
   )
 }
 
-function Experience() {
+function Experiences() {
   return (
     <main className="page-container">
       <WorkSection items={experiences} />
@@ -336,48 +435,15 @@ function Experience() {
   )
 }
 
-function PersonalProjects() {
+function Explorations() {
   return (
     <main className="page-container">
-          <WorkSection items={personalProjects} />
-    </main>
-  )
-}
-
-function CV() {
-  return (
-    <main className="page-container">
-      <section className="cv-section">
-        <div className="cv-section-heading">
-          <h2>Curriculum vitae</h2>
-          <a className="primary-button" href="/cv.pdf" target="_blank" rel="noreferrer">
-            View CV <span>↗</span>
-          </a>
-        </div>
-
+      <article className="prose">
         <p>
-          My CV includes my education, professional experience, technical
-          background, and research experience.
+          Outside of work, I love learning and trying new things. Here is a glimpse. 
         </p>
-      </section>
-
-      <section className="cv-section">
-        <h2>Elsewhere</h2>
-        <div className="contact-list">
-          <a href="mailto:cyclaire25@gmail.com">
-            <span>Email</span>
-            <span>cyclaire25@gmail.com ↗</span>
-          </a>
-          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
-            <span>LinkedIn</span>
-            <span>Professional profile ↗</span>
-          </a>
-          <a href="https://github.com/cokeity" target="_blank" rel="noreferrer">
-            <span>GitHub</span>
-            <span>cokeity ↗</span>
-          </a>
-        </div>
-      </section>
+      </article>
+      <WorkSection items={explorations} />
     </main>
   )
 }
@@ -400,11 +466,10 @@ function App() {
 
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/about" element={<About />} />
           <Route path="/projects" element={<Projects />} />
-          <Route path="/experience" element={<Experience />} />
-          <Route path="/personal-projects" element={<PersonalProjects />} />
-          <Route path="/cv" element={<CV />} />
+          <Route path="/experiences" element={<Experiences />} />
+          <Route path="/explorations" element={<Explorations />} />
+          <Route path="/about" element={<About />} />
         </Routes>
 
         <Footer />
