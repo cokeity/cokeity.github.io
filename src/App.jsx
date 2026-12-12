@@ -12,36 +12,31 @@ const experiences = [
     category: 'ENGINEERING · APPLE · 2023 – PRESENT',
     title: 'Software Engineer, FPGA Prototyping & Emulation Team',
     description:
-      'Serving as lead frontend engineer on an internal hardware-lab platform, building full-stack features across a React frontend and Django microservices that provide web-based and CLI interfaces for managing prototyping resources—supporting ~80 administrators and thousands of FPGA and emulation users.',
-    tags: ['React', 'Django', 'Python', 'JavaScript', 'REST APIs'],
+      'Serving as lead frontend engineer on an internal platform, building full-stack features that provide web-based and CLI interfaces for managing chip prototyping systems. Supports over 80 admins and thousands of FPGA and emulation users.',
   },
   {
     category: 'ENGINEERING · APPLE · 2020 – 2023',
     title: 'Platform Engineer, FPGA Prototyping & Emulation Team',
     description:
-      'Developed SystemVerilog and C++ bus monitors and transactors used by multiple SoC verification teams to analyze interface activity and debug designs on emulators, and profiled runtime performance and resource consumption to guide compilation tradeoffs and annual budget planning.',
-    tags: ['SystemVerilog', 'C++', 'Python', 'Tcl', 'Emulation'],
+      'Developed SystemVerilog and C++ bus monitors and transactors used by SoC verification teams to analyze interface activity and debug designs on emulators. Profiled runtime performance and resource consumption to guide compile-time tradeoffs and annual budget planning.',
   },
   {
     category: 'ENGINEERING · APPLE · 2019',
     title: 'Platform Engineering Intern, FPGA Prototyping & Emulation Team',
     description:
-      'Designed and implemented an automation flow to validate time-domain multiplexing between FPGAs against real design hardware and specifications during initial system bring-up, and developed Python scripts to generate SystemVerilog, design files, and automation files for FPGA prototyping and bitstream generation.',
-    tags: ['Python', 'SystemVerilog', 'FPGA', 'Automation'],
+      'Designed and implemented an automation flow to validate time-domain multiplexing connections between FPGAs, deriving from real design hardware and specifications during initial FPGA system bring-up. Developed Python scripts to generate SystemVerilog, design files, and automation files.',
   },
   {
     category: 'ENGINEERING · META · 2018',
     title: 'Software Engineering Intern, Evergreen Team',
     description:
-      'Prototyped an optimization program for placing server racks in data centers to maximize resource utilization while balancing power, cooling, and network bandwidth constraints, and used SQL and Python to build and maintain data center resource management tooling.',
-    tags: ['Python', 'SQL', 'Optimization', 'Infrastructure'],
+      'Prototyped an optimization program with SQL and Python for placing server racks in data centers to maximize resource utilization while balancing power, cooling, and network bandwidth constraints.',
   },
   {
     category: 'ENGINEERING · META · 2017',
     title: 'Facebook University Intern, iOS',
     description:
-      'Collaborated in a three-person team to build a multilingual news application for iOS and explored experimental computer vision functionality to generate facts and facilitate news sharing.',
-    tags: ['Swift', 'iOS', 'Computer Vision'],
+      'Collaborated in a three-person team to build a multilingual news application for iOS.',
     link: {
       label: 'See Program Information',
       url: 'https://www.metacareers.com/blog/facebook-university-interns-give-us-a-behind-the-scenes-look-at-their-work/',
@@ -52,15 +47,13 @@ const experiences = [
     category: 'TEACHING · CARNEGIE MELLON UNIVERSITY · 2018–2019',
     title: 'Teaching Assistant, 18-220 Electronic Devices & Analog Circuits',
     description:
-      'Supported students in learning electronic and analog circuit concepts by supervising laboratory sessions, holding office hours, and grading assignments and exams. Helped students work through circuit analysis, frequency-domain behavior, filters, operational amplifiers, and transistors.',
-    tags: ['Teaching', 'Analog Circuits', 'Circuit Analysis'],
+      'Supported students in learning electronic and analog circuit concepts by supervising lab sessions, holding office hours, and grading assignments and exams. Helped students work through circuit analysis, frequency-domain behavior, filters, operational amplifiers, and transistors.',
   },
   {
     category: 'LEADERSHIP · CARNEGIE MELLON UNIVERSITY · 2017-2020',
     title: 'Production Director, WRCT 88.3FM',
     description:
       'Lead production of public affairs programming and train new producers at Carnegie Mellon University\'s student-run, non-commercial radio station, which broadcasts music, public affairs, and student-produced shows.',
-    tags: [],
     link: {
       label: 'Get to know WRCT',
       url: 'https://wrct.org',
@@ -74,7 +67,6 @@ const projects = [
     title: 'Resisthor',
     description:
       'Developed an automated system to identify, retrieve, and sort reusable resistors from breadboards to address component waste in university circuit laboratories. Designed and simulated a Z-axis rack-and-pinion mechanism and rotating robotic gripper; evaluated six stepper motors for movement, positioning accuracy, and timing to inform mechanical design.',
-    tags: ['Robotics', 'Mechanical Design', 'Stepper Motors', 'ECE Capstone'],
     link: {
       label: 'Watch Demo Video',
       url: 'https://course.ece.cmu.edu/~ece500/projects/s20-teamb7/2020/05/04/demo-video/',
@@ -85,14 +77,12 @@ const projects = [
     title: '5 Stage Pipeline Processor',
     description:
       'Designed and implemented a processor from the ground up in SystemVerilog through a sequence of increasingly complex assignments, culminating in a modern 5-stage pipelined architecture. Built and integrated processor components across successive stages, developing an understanding of processor datapaths, control logic, and modular hardware design.',
-    tags: ['RISC-V', 'System Verilog', 'Computer Architecture'],
   },
   {
     category: 'RESEARCH · CMU HCI · 2017 – 2018',
     title: 'Alex',
     description:
       'Intern at Carnegie Mellon University’s Human-Computer Interaction Institute contributing to the Alex Project, which investigated how cultural and linguistic congruence in virtual peer interactions affects student learning outcomes. Led two other students in developing a Python application to record participants’ pre- and post-interaction responses for research data collection.',
-    tags: ['HCI', 'Python', 'Language & Learning', 'Research'],
     link: {
       label: 'Learn More',
       url: 'https://www.justinecassell.com/articulab/projects/alex/',
@@ -103,7 +93,6 @@ const projects = [
     title: 'Sleep, Internet use, and depressive symptoms among college students',
     description:
       'Conducted independent research investigating the association between depressive symptoms and the ratio of time spent sleeping and using the Internet among college students. Analyzed data using multivariate regression in STATA. Received the Student Abstract Award Honorable Mention from the School Health Education and Services (SHES) Section at the 143rd American Public Health Association (APHA) Annual Meeting.',
-    tags: ['STATA', 'Multivariate Regression', 'Public Health'],
     link: {
       label: 'Read More',
       url: '/internetsleep.pdf',
@@ -114,15 +103,13 @@ const projects = [
     category: 'EXPLORATION · 2018',
     title: 'Bri{css}',
     description:
-      'Developed a physical-digital learning toolkit designed to introduce children to web development through hands-on, kinesthetic interaction. Using computer vision, the prototype recognized physical building blocks representing HTML elements and translated their spatial arrangements into generated code and a live website in a desktop application. The project explored how tangible interaction could make abstract programming concepts more approachable and encourage experimentation through play.',
-    tags: ['Computer Vision', 'Education'],
+      'Developed a physical-digital learning toolkit designed to introduce children to web development through kinesthetic interactions. Using computer vision, the prototype recognized physical building blocks representing HTML elements and translated their spatial arrangements into generated code and a live website in a desktop application. The project explored how physical interactions could make abstract programming concepts more approachable and encourage experimentation through play.',
   },
   {
     category: 'EXPLORATION · TARTANHACKS · 2017',
     title: 'XYZ',
     description:
       'Developed an Android application using Unity and the Vuforia API for an augmented-reality drawing experience, connecting a physical stylus and triangulating its position to render drawings in an augmented 3D environment. Awarded Most Likely to Make Tangible & Lasting Change at TartanHacks.',
-    tags: ['Unity', 'Vuforia', 'Android', 'Augmented Reality'],
     link: {
       label: 'View on Devpost',
       url: 'https://devpost.com/software/xyz-ar',
@@ -133,7 +120,6 @@ const projects = [
     title: 'SpotLight',
     description:
       'Built a motion-sensing directional light with Android Studio, Arduino, and infrared motion sensors so users can move around without turning on bright room lights, writing the Java code connecting the Android app to the Arduino device over Bluetooth. Received the User Impact Award Presented by Google at HackCMU.',
-    tags: ['Android', 'Java', 'Arduino', 'Bluetooth'],
     link: {
       label: 'View on Devpost',
       url: 'https://devpost.com/software/spotlight-mlc9xv',
@@ -144,7 +130,6 @@ const projects = [
     title: 'Random Tkinter',
     description:
       'Developed as many different short interactive modes as possible, ranging from simple flashing images to minigames. Built with Python and Tkinter for Carnegie Mellon’s 15-112 Intro to CS hackathon (Hack112). Recieved Most Useless Hack at Hack112 and lots of laughs!',
-    tags: ['Python', 'Tkinter'],
     link: {
       label: 'View on Devpost',
       url: 'https://devpost.com/software/random-tkinter',
@@ -255,8 +240,8 @@ function Home() {
       <section className="home-intro">
         <h2>Welcome to my collection of curiosities!</h2>
         <p className="home-description">
-          I'm Claire, an engineer, maker, and lifelong learner. From software and 
-          hardware to ceramics and everything in between, I enjoy exploring unfamiliar 
+          I'm Claire, an engineer, maker, and avid learner. From software and 
+          hardware to ceramics and anything in between, I enjoy exploring unfamiliar 
           ideas, learning from different perspectives, and finding connections across 
           disciplines.
         </p>
