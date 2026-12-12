@@ -102,8 +102,12 @@ const projects = [
     category: 'RESEARCH · NATIONAL YANG MING UNIVERSITY · 2014 – 2016',
     title: 'Sleep, Internet use, and depressive symptoms among college students',
     description:
-      'Independent researcher investigating the association between depressive symptoms and the ratio of time spent sleeping and using the Internet among college students using multivariate regression in STATA. Received a Student Award Honorable Mention at the 143rd APHA School Health and Services.',
+      'Conducted independent research investigating the association between depressive symptoms and the ratio of time spent sleeping and using the Internet among college students. Analyzed data using multivariate regression in STATA. Received the Student Abstract Award Honorable Mention from the School Health Education and Services (SHES) Section at the 143rd American Public Health Association (APHA) Annual Meeting.',
     tags: ['STATA', 'Multivariate Regression', 'Public Health'],
+    link: {
+      label: 'Read More',
+      url: '/internetsleep.pdf',
+    },
     note: 'Note: Per the American Public Health Association’s Past Meetings page, only programs and abstracts from 2020 onward are available online.',
   },
   {
@@ -210,7 +214,6 @@ function Header() {
     { label: 'Projects', to: '/projects' },
     { label: 'Experiences', to: '/experiences' },
     { label: 'Explorations', to: '/explorations' },
-    { label: 'CV & Contact', to: '/cv' },
   ]
 
   const [menuOpen, setMenuOpen] = useState(false)
@@ -250,13 +253,12 @@ function Home() {
   return (
     <main className="page-container home-page">
       <section className="home-intro">
-        <h1>Systems, people, and society.</h1>
-
+        <h2>Welcome to my collection of curiosities!</h2>
         <p className="home-description">
-          I'm Claire, a software engineer interested in the relationship
-          between computational systems, human behavior, and society.
-          I'm particularly curious about how technology influences what
-          we notice, choose, and understand.
+          I'm Claire, an engineer, maker, and lifelong learner. From software and 
+          hardware to ceramics and everything in between, I enjoy exploring unfamiliar 
+          ideas, learning from different perspectives, and finding connections across 
+          disciplines.
         </p>
 
         <div className="home-actions">
@@ -281,62 +283,29 @@ function About() {
       <div className="about-layout">
         <aside className="about-sidebar">
           <div className="profile-placeholder">
-            <span>PHOTO</span>
+            <img src="/images/propic.jpeg" alt="Claire Chen" />
           </div>
           <div className="sidebar-detail">
             <span className="eyebrow">BACKGROUND</span>
-            <p>M.S. & B.S. ECE, Carnegie Mellon</p>
+            <p>M.S. & B.S. ECE, Carnegie Mellon University</p>
             <p>Minor in HCI</p>
             <p>Software Engineer, Apple</p>
           </div>
         </aside>
 
         <article className="prose">
-          <h2>Engineering gave me a way to build technology. Research made me curious about what technology builds in us.</h2>
+          <h2>Building technology and designing for people.</h2>
 
           <p>
-            I completed my B.S. and M.S. in Electrical and Computer Engineering
-            with a minor in Human-Computer Interaction through Carnegie Mellon
-            University’s Integrated Bachelor’s/Master’s program, and went on to
-            work on Apple’s FPGA Prototyping & Emulation team. Starting as a
-            Platform Engineer building SystemVerilog and C++ bus monitors and
-            profiling emulation performance, I now serve as a Software Engineer
-            and lead frontend engineer building full-stack React and Django
-            tools used by administrators and thousands of hardware engineers.
+            I studied Electrical and Computer Engineering at Carnegie Mellon University, 
+            earning both my B.S. and M.S. degrees, with a minor in Human-Computer 
+            Interaction. My studies gave me the technical foundation to build hardware  
+            and software. At Apple, I've continued sharpening my engineering expertise 
+            while exploring how the tools I build shape the way people make decisions
+            and interact with systems. I'm interested in how we can design technology that 
+            expands people's capabilities and bring out their creativity and uniqueness.
           </p>
 
-          <p>
-            Alongside engineering—including earlier internships on data center
-            optimization and iOS at Meta and teaching Electronic Devices and
-            Analog Circuits at CMU—I became interested in the relationship
-            between technology and human behavior. At CMU’s Human-Computer
-            Interaction Institute, I contributed to the Alex Project, studying
-            how cultural and linguistic congruence in virtual peer interactions
-            affects student learning outcomes, after earlier independent
-            research at National Yang Ming University examining time-use
-            patterns and depressive symptoms among college students.
-          </p>
-
-          <p>
-            Those experiences helped me think about how an interactive agent’s
-            language and behavior can shape a learning experience, as well as
-            the broader assumptions embedded in computational systems and the
-            people those systems are designed to serve.
-          </p>
-
-          <h3>What I'm interested in studying</h3>
-
-          <p>
-            I'm interested in understanding how computational systems
-            participate in social life: how they influence attention,
-            behavior, identity, agency, and the ways people relate to one
-            another.
-          </p>
-
-          <p>
-            I want to bring together technical understanding and a
-            human-centered perspective to study these questions more deeply.
-          </p>
           <div className="cv-section-heading">
           <a className="primary-button" href="/cv.pdf" target="_blank" rel="noreferrer">
             View CV <span>↗</span>
