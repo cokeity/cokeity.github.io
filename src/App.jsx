@@ -103,7 +103,11 @@ const projects = [
     category: 'EXPLORATION · 2018',
     title: 'Bri{css}',
     description:
-      'Developed a physical-digital learning toolkit designed to introduce children to web development through kinesthetic interactions. Using computer vision, the prototype recognized physical building blocks representing HTML elements and translated their spatial arrangements into generated code and a live website in a desktop application. The project explored how physical interactions could make abstract programming concepts more approachable and encourage experimentation through play.',
+      'Developed a physical-digital learning toolkit designed to introduce children to web development through kinesthetic interactions. Using computer vision, the prototype recognized physical building blocks representing HTML elements and translated their spatial arrangements into generated code and a live website. The project explored how a physical interface could make abstract programming concepts approachable and encourage experimentation through play.',
+    link: {
+      label: 'Follow our first 24 hours',
+      url: 'https://saclho.medium.com/tartanhacks-2018-859b2f04be0f'
+    }
   },
   {
     category: 'EXPLORATION · TARTANHACKS · 2017',
@@ -240,9 +244,9 @@ function Home() {
       <section className="home-intro">
         <h2>Welcome to my collection of curiosities!</h2>
         <p className="home-description">
-          I'm Claire, an engineer, maker, and avid learner. From software and 
-          hardware to ceramics and anything in between, I enjoy exploring unfamiliar 
-          ideas, learning from different perspectives, and finding connections across 
+          I'm Claire! I'm a creator and avid learner. From software and hardware 
+          to ceramics and anything in between, I enjoy exploring unfamiliar ideas, 
+          learning from different perspectives, and finding connections across 
           disciplines.
         </p>
 
